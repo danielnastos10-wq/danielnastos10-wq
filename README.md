@@ -1,5 +1,9 @@
-## Hi there 👋
+<h1 alingn= "center">Olá, Daniel aqui! 👋
 
+
+- 🎓Faço Técnico em informática
+- 🎓Procuro um estagio na área de tecnologia
+- 📫 Contate-me com o email: danielnastos10@gmail.com
 <!--
 **danielnastos10-wq/danielnastos10-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
